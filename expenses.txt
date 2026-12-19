@@ -1,0 +1,8 @@
+1|Lunch|120.0|Food|2026-12-14
+2|Metro Ticket|15.0|Transport|2026-12-14
+3|Electricity Bill|350.5|Bills|2026-12-15
+4|Coffee and Croissant|65.0|Food|2026-12-15
+5|Winter Jacket|850.0|Shopping|2026-12-16
+6|Pharmacy Vitamins|180.0|Health|2026-12-17
+7|Cinema Night|210.0|Entertainment|2026-12-18
+8|Phone Recharge|100.0|Bills|2026-12-19
